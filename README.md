@@ -1,47 +1,31 @@
-# Егор Анищенко — Fullstack / AI-разработчик
+# Егор Анищенко
 
-Делаю AI-автоматизацию и веб-продукты для логистики, производства и сервисного бизнеса: от разбора процесса до работающего сервиса в продакшене. В разработке с 2020 года, с 2026-го — студия [Kolorit Lab](https://kolorit.ocean-site.workers.dev).
+Fullstack-разработчик. Пишу на TypeScript и Python: веб-приложения на React и Node.js, базы на PostgreSQL (Supabase), Telegram-боты, автоматизация на n8n. Подключаю LLM (OpenAI, Claude) к рабочим процессам: ассистенты, агенты, обработка документов.
 
-**Стек:** TypeScript · React · Node.js · Python · Supabase / PostgreSQL · n8n · OpenAI / Claude API · Telegram Bot API и Mini Apps · Cloudflare Workers · Docker
+Работаю на себя с 2020 года, с 2026-го под названием [Kolorit Lab](https://kolorit.ocean-site.workers.dev). Клиенты в основном из логистики и складов.
 
-**Как работаю:** быстро делаю прототип с ИИ-ассистентами (Claude Code, Cursor), затем довожу до надёжного состояния — тесты, бэкапы, обработка ошибок, деплой.
+## Что делал
 
----
+**Telegram-бот и Mini App для логистической компании «Океан» (клиент).** Расчёт стоимости доставки Грузия ⇄ Россия, СНГ, ОАЭ, ассистент, отслеживание груза, два языка. [Открыть](https://ocean-miniapp.ocean-site.workers.dev)
 
-## Проекты
+<img src="img/ocean-miniapp.jpg" width="260">
 
-### Trailix — планирование загрузки фуры
-Раскладка груза под порядок выгрузки на нескольких точках, расчёт нагрузки на оси по каждому участку маршрута, 3D-схема кузова, пошаговый режим для грузчиков со сканированием штрихкодов.
-`React` `TypeScript` `Supabase` `Vitest` `Cloudflare` · [открыть](https://trailix.ocean-site.workers.dev)
+**Планирование загрузки фур.** Раскладывает груз по точкам выгрузки, считает нагрузку на оси на каждом участке маршрута, показывает 3D-схему кузова. Для грузчиков есть пошаговый режим со сканированием штрихкодов. React, TypeScript, Supabase. Код закрыт, могу показать на собеседовании. [Открыть](https://trailix.ocean-site.workers.dev)
 
 <img src="img/trailix-3d.jpg" width="49%"> <img src="img/trailix-plan.jpg" width="49%">
 
-*Коммерческий продукт, исходный код закрыт — покажу на собеседовании.*
+**Учёт работы склада.** Простои техники, отчёты по сменам, задания сотрудникам через Telegram, выгрузка из 1С. Node.js, SQLite.
 
-### Telegram-бот и Mini App для логистической компании «Океан» (клиент)
-Калькулятор доставки Грузия ⇄ Россия / СНГ / ОАЭ, AI-ассистент, отслеживание груза, RU / EN.
-`Telegram Mini Apps` `Bot API` `Cloudflare Workers` · [открыть](https://ocean-miniapp.ocean-site.workers.dev)
+**Сверка документации для инженера ТЭС (клиент).** Скрипт на Python, который сравнивает проектную документацию по трубопроводам.
 
-<img src="img/ocean-miniapp.jpg" width="280">
+**CRM для отдела продаж** на Supabase с ежедневными бэкапами. [Открыть](https://mycrm-tallyman.ocean-site.workers.dev)
 
-### Цифровой двойник склада
-Позиции техники и людей в реальном времени, простои и пустые пробеги, отчёты по сменам, ABC/XYZ-анализ остатков, задания сотрудникам через Telegram-бота, синхронизация с 1С по OData, подключение камер (YOLO).
-`Node.js` `SQLite` `SSE` `Python`
+Ещё боты для записи клиентов на n8n и сайты на Astro.
 
-### CRM для продаж
-Форк Atomic CRM: локализация, свои воронки, импорт 200+ компаний, ежедневные автоматические бэкапы, деплой на Cloudflare.
-`React` `Supabase` · [открыть](https://mycrm-tallyman.ocean-site.workers.dev)
+## Стек
 
-### AI-консьержи для записи клиентов (n8n)
-Вход из Instagram / WhatsApp / Telegram в единый формат, AI-агент с инструментами (свободные слоты, запись, перенос, отмена), передача диалога администратору, напоминания.
-`n8n` `LLM` `AI Agents`
+TypeScript, React, Node.js, Python, PostgreSQL, Supabase, n8n, OpenAI API, Claude API, Telegram Bot API, Cloudflare Workers, Docker, Git
 
-### Ещё
-По заказу инженера ТЭС — сверка инженерной документации трубопроводов (Python, Streamlit); парсер заявок из Telegram-чатов, сайты на Astro с SEO.
+## Связь
 
-<img src="img/kolorit.jpg" width="600">
-
----
-
-## Контакты
-[LinkedIn](https://www.linkedin.com/in/egor-anishchenko-690319445/) · [hh.ru](https://hh.ru/resume/d2657c15ff117c1cdb0039ed1f53474d6d3445) · Тбилиси, UTC+4, удалённо · English B2
+[LinkedIn](https://www.linkedin.com/in/egor-anishchenko-690319445/) · [hh.ru](https://hh.ru/resume/d2657c15ff117c1cdb0039ed1f53474d6d3445) · Тбилиси, удалённо · English B2
