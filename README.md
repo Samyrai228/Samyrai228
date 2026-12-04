@@ -18,7 +18,7 @@
 
 *Коммерческий продукт, исходный код закрыт — покажу на собеседовании.*
 
-### Telegram-бот и Mini App для логистической компании
+### Telegram-бот и Mini App для логистической компании «Океан» (клиент)
 Калькулятор доставки Грузия ⇄ Россия / СНГ / ОАЭ, AI-ассистент, отслеживание груза, RU / EN.
 `Telegram Mini Apps` `Bot API` `Cloudflare Workers` · [открыть](https://ocean-miniapp.ocean-site.workers.dev)
 
@@ -37,7 +37,7 @@
 `n8n` `LLM` `AI Agents`
 
 ### Ещё
-Сверка инженерной документации трубопроводов (Python, Streamlit), парсер заявок из Telegram-чатов, сайты на Astro с SEO.
+По заказу инженера ТЭС — сверка инженерной документации трубопроводов (Python, Streamlit); парсер заявок из Telegram-чатов, сайты на Astro с SEO.
 
 <img src="img/kolorit.jpg" width="600">
 
